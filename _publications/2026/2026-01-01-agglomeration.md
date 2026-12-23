@@ -2,7 +2,7 @@
 title:          "How Business Agglomeration Affects Individual Points-of-Interest: A Causal Effect Estimation Perspective"
 date:           2026-01-01 00:01:00 +0800
 selected:       true
-pub:            "ACM Transactions on Knowledge Discovery from Data (TKDD)"
+pub:            'ACM Transactions on Knowledge Discovery from Data (<strong style="color: #dc3545;">TKDD</strong>)'
 pub_date:       "2026"
 pub_last:       ''
 abstract: >-

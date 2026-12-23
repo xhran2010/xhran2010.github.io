@@ -2,7 +2,7 @@
 title:          "Intelligent Electric Vehicle Charging Recommendation Based on Multi-Agent Reinforcement Learning"
 date:           2021-04-19 00:01:00 +0800
 selected:       false
-pub:            "The Web Conference (WWW)"
+pub:            'The Web Conference (<strong style="color: #dc3545;">WWW</strong>)'
 pub_date:       "2021"
 pub_last:       ''
 abstract: >-

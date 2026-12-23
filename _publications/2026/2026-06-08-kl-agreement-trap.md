@@ -3,7 +3,7 @@ title:          "Escaping the KL Agreement Trap in On-Policy Distillation"
 date:           2026-06-08 00:01:00 +0800
 selected:       true
 pub_post:       ", Main Conference"
-pub:            "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+pub:            'Conference on Empirical Methods in Natural Language Processing (<strong style="color: #dc3545;">EMNLP</strong>)'
 pub_date:       "2026"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Oral</span>'
 abstract: >-

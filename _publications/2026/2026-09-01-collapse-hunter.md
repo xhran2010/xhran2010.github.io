@@ -2,7 +2,7 @@
 title:          "Collapse Hunter: Tackling the Dimensional Degeneration in Generative Ranking"
 date:           2026-09-01 00:01:00 +0800
 selected:       true
-pub:            "Conference on Neural Information Processing Systems (NeurIPS)"
+pub:            'Conference on Neural Information Processing Systems (<strong style="color: #dc3545;">NeurIPS</strong>)'
 pub_date:       "2026"
 pub_last:       ''
 cover:          /assets/images/covers/svan.png
