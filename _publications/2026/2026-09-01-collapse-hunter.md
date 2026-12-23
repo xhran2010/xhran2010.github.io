@@ -18,4 +18,7 @@ authors:
 - Shudong Huang
 - Haijie Gu
 - Hui Xiong
+links:
+  Paper: https://openreview.net/pdf?id=DQIpp6LGTM
+  Code: https://github.com/xhran2010/Collapse-Hunter
 ---
